@@ -1,0 +1,62 @@
+/* styles.css — Tumble Yard chrome: chunky toolbar, bright panel, big type.
+   The layout is fixed at 1280px wide so screenshots are exactly 1280x720. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #1a2a4a; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#app { width: 1280px; margin: 0 auto; background: #1a2a4a; }
+#toolbar {
+  display: flex; align-items: center; gap: 6px;
+  background: linear-gradient(180deg, #2f3542, #232936);
+  padding: 10px 12px; border-bottom: 4px solid #ffa502;
+}
+.game-title {
+  color: #fff; font-size: 26px; font-weight: 900; letter-spacing: 1px;
+  line-height: 1; margin-right: 8px; white-space: nowrap;
+  text-shadow: 2px 2px 0 #e84118;
+}
+.game-sub { font-size: 11px; color: #ffd32a; letter-spacing: 2px; margin-top: 3px; text-shadow: none; }
+.tool-btn {
+  background: #57606f; color: #fff; border: 2px solid #2f3542; border-radius: 10px;
+  font-size: 15px; font-weight: 700; padding: 9px 10px; cursor: pointer; white-space: nowrap;
+}
+.tool-btn:hover { background: #747d8c; transform: translateY(-1px); }
+.tool-btn.active { background: #ffa502; color: #2f3542; border-color: #fff; }
+.boom-btn { background: #e84118; margin-left: auto; font-size: 16px; }
+.boom-btn:hover { background: #ff6b4a; }
+#middle { display: flex; }
+#panel {
+  width: 196px; flex: none; background: #232936; color: #fff;
+  padding: 12px 10px; display: flex; flex-direction: column; gap: 7px;
+}
+.panel-sec { font-size: 12px; font-weight: 900; letter-spacing: 2px; color: #ffd32a; margin-top: 6px; }
+.panel-btn {
+  background: #3742fa; color: #fff; border: none; border-radius: 8px;
+  font-size: 14px; font-weight: 700; padding: 8px 6px; cursor: pointer; text-align: left;
+}
+.panel-btn:hover { background: #5352ed; }
+.panel-btn.active { background: #ffa502; color: #2f3542; }
+.panel-row { font-size: 14px; color: #dfe4ea; }
+.panel-row.big { font-size: 17px; font-weight: 900; color: #fff; }
+.panel-status { font-size: 13px; color: #7bed9f; line-height: 1.35; min-height: 34px; }
+.panel-help { font-size: 11px; color: #a4b0be; line-height: 1.45; margin-top: auto; }
+#panel input[type="range"] { width: 100%; accent-color: #ffa502; }
+#stage { position: relative; width: 1084px; height: 636px; flex: none; }
+#game { display: block; width: 1084px; height: 636px; cursor: crosshair; }
+#banner {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  pointer-events: none;
+}
+#banner-text { text-align: center; background: rgba(47, 53, 66, 0.88); border: 4px solid #ffd32a; border-radius: 18px; padding: 22px 40px; }
+.banner-big { font-size: 44px; font-weight: 900; color: #ffd32a; text-shadow: 2px 2px 0 #e84118; }
+.banner-sub { font-size: 20px; color: #fff; margin-top: 8px; }
+#help-box {
+  position: absolute; top: 24px; left: 50%; transform: translateX(-50%);
+  width: 640px; background: rgba(35, 41, 54, 0.97); color: #fff;
+  border: 3px solid #ffa502; border-radius: 14px; padding: 18px 22px; z-index: 5;
+}
+#help-box h2 { color: #ffd32a; margin-bottom: 10px; }
+#help-box p { font-size: 14px; line-height: 1.5; margin-bottom: 8px; }
+.hidden { display: none !important; }
+#foot {
+  background: #232936; color: #a4b0be; font-size: 12px; letter-spacing: 1px;
+  padding: 7px 12px; text-align: center;
+}

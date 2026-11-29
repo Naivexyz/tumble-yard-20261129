@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumble Yard — build it, break it, drive it</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="toolbar" aria-label="Build toolbar"></header>
+  <div id="middle">
+    <aside id="panel" aria-label="Physics controls and goal"></aside>
+    <main id="stage">
+      <canvas id="game" width="1084" height="636"></canvas>
+      <div id="banner" class="hidden"><div id="banner-text"></div></div>
+      <div id="help-box" class="hidden">
+        <h2>How to play Tumble Yard</h2>
+        <p><b>Build:</b> pick Ball, Box, Plank, Wheel, Spring, Rope or Bomb in the toolbar, then click (or drag for planks) on the yard. Grab drags bodies around. Erase removes them.</p>
+        <p><b>Break:</b> plant bombs, hit <b>BOOM</b> (B) and watch towers fly. Springs and ropes hold builds together — or snap.</p>
+        <p><b>Drive:</b> spawn a Car (9) and hold <b>A / D</b> to drive. Jump the ramp, land on the crates.</p>
+        <p><b>Goal:</b> collect all <b>3 gold stars</b> — a falling part has to touch one. Beat the timer for ★★★.</p>
+        <p><b>Physics lab:</b> Pause (Space), Slow-mo (F), Gravity 0.2×–2× (G), Wind slider. Presets build a tower, rope bridge, domino run or car ramp in one click.</p>
+        <p>100% original art, sound and code. No network, no tracking.</p>
+      </div>
+    </main>
+  </div>
+  <footer id="foot">TUMBLE YARD · a 2D physics sandbox · original game by Naivexyz · H help</footer>
+</div>
+<pre id="probe-result" style="display:none"></pre>
+<pre id="errors" style="display:none"></pre>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
